@@ -8,6 +8,12 @@
 # Rollback backups (local only)
 rollback/
 
+# Backup files
+*.bak
+
+# Generated cuts (local only)
+assets/cuts/
+
 # OS files
 Thumbs.db
 .DS_Store
