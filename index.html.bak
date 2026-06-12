@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BJORN ELSA</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/main.css">
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div class="loader">
+
+<div class="loader-word active">BJORN</div>
+<div class="loader-word">ELSA</div>
+<div class="loader-word">PARIS</div>
+<div class="loader-word">MILAN</div>
+<div class="loader-word">TOKYO</div>
+
+</div>
+
+<!-- CURSOR -->
+
+<div class="cursor">
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div class="cursor-text">VIEW</div>
+</div>
+
+<!-- GRAIN -->
+
+<div class="grain"></div>
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="brand">
+
+BJORN ELSA
+
+</div>
+
+<div class="menu-trigger">
+MENU
+</div>
+
+</header>
+
+<!-- MENU OVERLAY -->
+
+<div class="menu-overlay">
+
+<div class="menu-overlay-inner">
+
+<div class="menu-close">
+CLOSE
+</div>
+
+<div class="menu-brand">
+BJORN ELSA
+</div>
+
+<div class="menu-items">
+
+<a href="#editorial" class="menu-item">
+<span class="menu-num">01</span>
+<span class="menu-title">EDITORIAL</span>
+</a>
+
+<a href="#campaign" class="menu-item">
+<span class="menu-num">02</span>
+<span class="menu-title">CAMPAIGNS</span>
+</a>
+
+<a href="#archive" class="menu-item">
+<span class="menu-num">03</span>
+<span class="menu-title">ARCHIVE</span>
+</a>
+
+<a href="#contact" class="menu-item">
+<span class="menu-num">04</span>
+<span class="menu-title">BOOKINGS</span>
+</a>
+
+</div>
+
+<div class="menu-bottom">
+
+<div class="menu-cities">
+<span>PARIS</span>
+<span>MILAN</span>
+<span>TOKYO</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-bg">
+
+BJORN
+
+</div>
+
+<div class="hero-left">
+
+<div class="hero-meta">
+
+PARIS / MILAN / LONDON / TOKYO
+
+</div>
+
+<h1>
+
+BJORN
+
+<span>ELSA</span>
+
+</h1>
+
+<p>
+
+INTERNATIONAL RUNWAY / ARTIST / MUSE
+
+</p>
+
+</div>
+
+<div class="hero-right">
+
+<img src="assets/hero.jpg" alt="Bjorn Elsa">
+
+</div>
+
+</section>
+
+<!-- EDITORIAL -->
+
+<section id="editorial" class="editorial">
+
+<div class="section-label">
+
+EDITORIAL MOSAIC
+
+</div>
+
+<div class="editorial-grid">
+
+<div class="look look01">
+<img src="assets/look01.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 01</span>
+<span class="look-location">PARIS FW27</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look02">
+<img src="assets/look02.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 02</span>
+<span class="look-location">COUTURE STUDY</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look03">
+<img src="assets/look03.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 03</span>
+<span class="look-location">OPERA HOUSE</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look04">
+<img src="assets/look04.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 04</span>
+<span class="look-location">SILVER EDITION</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look05">
+<img src="assets/look05.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 05</span>
+<span class="look-location">NIGHT COLLECTION</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look06">
+<img src="assets/look06.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 06</span>
+<span class="look-location">RUNWAY TEST</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look07">
+<img src="assets/look07.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 07</span>
+<span class="look-location">FINAL FITTING</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look08">
+<img src="assets/look08.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 08</span>
+<span class="look-location">MONOCHROME I</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look09">
+<img src="assets/look09.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 09</span>
+<span class="look-location">MONOCHROME II</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look10">
+<img src="assets/look10.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 10</span>
+<span class="look-location">BACKSTAGE</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look11">
+<img src="assets/look11.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 11</span>
+<span class="look-location">ARCHIVE CUT</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look look12">
+<img src="assets/look12.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 12</span>
+<span class="look-location">LAST LOOK</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- MODEL NOTE -->
+
+<section class="model-note">
+
+<div class="model-note-inner">
+
+<div class="model-note-number">
+00
+</div>
+
+<div class="model-note-copy">
+<p>
+Born between cities and seasons,
+BJORN ELSA moves through fashion
+as both subject and silhouette.
+
+Paris FW27 marks an ongoing study in
+monochrome tailoring, architectural form,
+and quiet presence.
+<span class="model-signature">— PARIS / FW27
+</span>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RUNWAY WALL -->
+
+<section class="runway-wall">
+
+<div class="runway-track">
+
+RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY RUNWAY
+
+</div>
+
+</section>
+
+<!-- CAMPAIGN 01 -->
+
+<section id="campaign" class="campaign">
+
+<div class="campaign-image">
+
+<img src="assets/campaign01.jpg">
+
+</div>
+
+<div class="campaign-copy">
+
+<div class="campaign-number">
+
+001
+
+</div>
+
+<h2>
+
+SAINT LAURENT
+
+FW26
+
+</h2>
+
+<p>
+
+PARIS FASHION WEEK
+
+</p>
+
+</div>
+
+</section>
+
+<!-- SECOND MOSAIC -->
+
+<section class="editorial editorial-02">
+
+<div class="section-label">
+
+CAMPAIGN DETAILS
+
+</div>
+
+<div class="editorial-grid small-grid">
+
+<div class="look">
+<img src="assets/look05.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 05</span>
+<span class="look-location">COUTURE DETAIL</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look06.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 06</span>
+<span class="look-location">STUDIO CUT</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look07.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 07</span>
+<span class="look-location">FABRIC STUDY</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look08.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 08</span>
+<span class="look-location">SILHOUETTE II</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look09.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 09</span>
+<span class="look-location">CLOSING LOOK</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look10.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 10</span>
+<span class="look-location">BACKSTAGE CUT</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look11.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 11</span>
+<span class="look-location">TEXTURE STUDY</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+<div class="look">
+<img src="assets/look12.jpg">
+<div class="look-overlay">
+<div class="look-meta">
+<span class="look-number">LOOK 12</span>
+<span class="look-location">FINAL POSE</span>
+</div>
+<div class="look-view">VIEW</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- CAMPAIGN 02 -->
+
+<section class="campaign reverse">
+
+<div class="campaign-copy">
+
+<div class="campaign-number">
+
+002
+
+</div>
+
+<h2>
+
+PRADA
+
+FW26
+
+</h2>
+
+<p>
+
+MILAN FASHION WEEK
+
+</p>
+
+</div>
+
+<div class="campaign-image">
+
+<img src="assets/campaign02.jpg">
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote-wall">
+
+<h2>
+
+SOME MODELS
+
+WEAR THE GARMENT.
+
+SHE CHANGES
+
+ITS MEANING.
+
+</h2>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat">
+
+<span>037</span>
+
+<p>SHOWS CLOSED</p>
+
+</div>
+
+<div class="stat">
+
+<span>084</span>
+
+<p>EDITORIALS</p>
+
+</div>
+
+<div class="stat">
+
+<span>012</span>
+
+<p>COUNTRIES</p>
+
+</div>
+
+</section>
+
+<!-- ARCHIVE -->
+
+<section id="archive" class="archive">
+
+<div class="archive-left">
+
+<div class="archive-item" data-image="assets/archive01.jpg">
+
+001 SAINT LAURENT FW26
+
+</div>
+
+<div class="archive-item" data-image="assets/archive02.jpg">
+
+002 CHANEL HC26
+
+</div>
+
+<div class="archive-item" data-image="assets/archive03.jpg">
+
+003 DIOR SS27
+
+</div>
+
+<div class="archive-item" data-image="assets/archive04.jpg">
+
+004 VALENTINO RESORT
+
+</div>
+
+<div class="archive-item" data-image="assets/archive05.jpg">
+
+005 PRADA FW26
+
+</div>
+
+<div class="archive-item" data-image="assets/archive06.jpg">
+
+006 GUCCI FW26
+
+</div>
+
+</div>
+
+<div class="archive-right">
+
+<img
+id="archivePreview"
+src="assets/archive01.jpg"
+alt="Archive Preview">
+
+</div>
+
+</section>
+
+<!-- BOOKINGS -->
+
+<section id="contact" class="contact">
+
+<div class="booking-grid">
+
+<div class="booking-left">
+
+<div class="booking-label">
+BOOKINGS
+</div>
+
+<h2>
+SELECTED
+PROJECTS
+ONLY
+</h2>
+
+</div>
+
+<div class="booking-right">
+
+<a href="mailto:management@bjornelsa.com">
+management@bjornelsa.com
+</a>
+
+<div class="cities">
+
+<span>PARIS</span>
+<span>MILAN</span>
+<span>TOKYO</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- END CARD -->
+
+<section class="end-card">
+
+<h2>
+
+BJORN
+ELSA
+
+</h2>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-left">
+
+<div class="footer-brand">
+A LOOKBOOK Studio Experience
+</div>
+
+<div class="footer-copyright">
+© Norman James
+</div>
+
+</div>
+
+<div class="footer-right">
+
+made with love ❤️ by Empathy Studio
+
+</div>
+
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

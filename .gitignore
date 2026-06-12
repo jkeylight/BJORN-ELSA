@@ -1,0 +1,17 @@
+# Fashion-SOTD Skill Files (internal doctrine — not for public repo)
+*.SKILL.md
+*.SKILL.md.bak
+
+# Text reference files (internal documentation)
+*.txt
+
+# Rollback backups (local only)
+rollback/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
